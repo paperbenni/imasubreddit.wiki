@@ -1,0 +1,4 @@
+Welcome to the imasubreddit wiki!
+# Overview
+Imasubreddit lets you create a chatbot out of the comments of a subreddit. 
+It uses a neural network to reconstruct what a member would have answered to its input. 
