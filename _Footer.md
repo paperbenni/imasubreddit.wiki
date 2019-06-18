@@ -1,0 +1,1 @@
+This repo is part of a school project, but feel free to have fun with it!
