@@ -18,6 +18,24 @@ Then just follow these steps:
  2. Choose Dropbox API
  3. Give it access to your entire Dropbox
  4. Choose any name you want, any name can only be used once
+ 5. Click Create App
+![screenshot](https://imgur.com/17GVSaD.png)
+You'll find yourself on the settings page. 
+Click enable additional users (This is not strictly necessary, but good practice)
+Under "Generated access token" click on "generate". Refresh the page to generate another one.
+Take note of this token, this is what gives my app access to your Dropbox to store its data. 
 
 ## Getting the data
-
+### Docker runtime
+For this step we'll need a docker runtime.
+You can use any service or PC that is capable of running docker images. 
+If you're running Linux, just install docker for your distro and open up a terminal. 
+Another possibility is using a hosted service like Heroku or AWS. 
+A quick and easy way is using a temporary sandbox environment like [play-with-docker](https://labs.play-with-docker.com/). If you're going for one of the other methods, you probably know what you're doing. For the sandbox, go to the website, log in with your docker account and click "start". Add a new instance with the button on the left and you got yourself a full on linux machine with docker installed running in the cloud. As it says, this VM is only for playing around. Using credentials is discouraged, another reason why I recommend a throw-away Dropbox account for this. Also it gets deleted once the countdown in the top-left corner reaches zero. Once you got a command-line and docker in front of you, move on to the next step. 
+### Running the scraper. 
+This one's easy. Tpye the following command in the command line and fill in your details. 
+```
+docker run -e REDDIT=yourreddit -e LIMIT=yourlimit -e DROPTOKEN=yourdropboxtoken -it paperbenni/reddit
+```
+#### Explanation
+ - REDDIT: The subreddit you want to get the data from. 
