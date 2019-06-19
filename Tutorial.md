@@ -46,3 +46,6 @@ docker run -e REDDIT=yourreddit -e LIMIT=yourlimit -e DROPTOKEN=yourdropboxtoken
 ```sh
 docker run -e REDDIT=space -e LIMIT=10000 -e DROPTOKEN=_FoM9MfK1pAAAAAursAAAl-IylDPdYQQ0e3r-4N9M9NWA0oiJHDWssi6UdAlaKLaO -it paperbenni/reddit
 ```
+## Filtering, combining and formatting the data
+In this step we'll prepare the downloaded data for using it to train the bot. 
+Go into your Dropbox. You should see a bunch of folders if you ran my docker container on a few subreddits. Download them all to your hard drive. Next, put all of the data (should be in txt format) you want your bot to use into a seperate folder. You may combine multiple subreddits to get a "cross-breeded" bot. 
