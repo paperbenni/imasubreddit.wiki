@@ -34,8 +34,15 @@ Another possibility is using a hosted service like Heroku or AWS.
 A quick and easy way is using a temporary sandbox environment like [play-with-docker](https://labs.play-with-docker.com/). If you're going for one of the other methods, you probably know what you're doing. For the sandbox, go to the website, log in with your docker account and click "start". Add a new instance with the button on the left and you got yourself a full on linux machine with docker installed running in the cloud. As it says, this VM is only for playing around. Using credentials is discouraged, another reason why I recommend a throw-away Dropbox account for this. Also it gets deleted once the countdown in the top-left corner reaches zero. Once you got a command-line and docker in front of you, move on to the next step. 
 ### Running the scraper. 
 This one's easy. Tpye the following command in the command line and fill in your details. 
-```
+```sh
 docker run -e REDDIT=yourreddit -e LIMIT=yourlimit -e DROPTOKEN=yourdropboxtoken -it paperbenni/reddit
 ```
 #### Explanation
- - REDDIT: The subreddit you want to get the data from. 
+ - **REDDIT:** The subreddit you want to get the data from. Do **not** include the "r/"
+ - **LIMIT:** The amount of comment-answer pairs you want to scrape. Higher limits obviously take longer, so make sure to keep track of the countdown when using play-with-docker. Also be aware that smaller subreddits might not have the specified amount of comments with answers. 
+ - **DROPTOKEN:** The app will use this to upload the scraped data to your dropbox. 
+
+#### Example
+```sh
+docker run -e REDDIT=space -e LIMIT=10000 -e DROPTOKEN=_FoM9MfK1pAAAAAursAAAl-IylDPdYQQ0e3r-4N9M9NWA0oiJHDWssi6UdAlaKLaO -it paperbenni/reddit
+```
