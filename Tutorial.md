@@ -40,12 +40,25 @@ docker run -e REDDIT=yourreddit -e LIMIT=yourlimit -e DROPTOKEN=yourdropboxtoken
 #### Explanation
  - **REDDIT:** The subreddit you want to get the data from. Do **not** include the "r/"
  - **LIMIT:** The amount of comment-answer pairs you want to scrape. Higher limits obviously take longer, so make sure to keep track of the countdown when using play-with-docker. Also be aware that smaller subreddits might not have the specified amount of comments with answers. 
- - **DROPTOKEN:** The app will use this to upload the scraped data to your dropbox. 
+ - **DROPTOKEN:** The app will use this to upload the scraped data to your Dropbox. 
 
 #### Example
 ```sh
 docker run -e REDDIT=space -e LIMIT=10000 -e DROPTOKEN=_FoM9MfK1pAAAAAursAAAl-IylDPdYQQ0e3r-4N9M9NWA0oiJHDWssi6UdAlaKLaO -it paperbenni/reddit
 ```
 ## Filtering, combining and formatting the data
-In this step we'll prepare the downloaded data for using it to train the bot. 
-Go into your Dropbox. You should see a bunch of folders if you ran my docker container on a few subreddits. Download them all to your hard drive. Next, put all of the data (should be in txt format) you want your bot to use into a seperate folder. You may combine multiple subreddits to get a "cross-breeded" bot. 
+In this step we'll prepare the downloaded data for training the bot. 
+Go into your Dropbox. You should see a bunch of folders if you ran my docker container on a few subreddits. Download them all to your hard drive. Next, put all of the data (it should be in txt format) you want your bot to use into a separate folder. You may combine multiple subreddits to get a "mixed" bot. 
+Then open up a bash shell. If you're on Linux that's what's running in your terminal by default. 
+type
+``sh
+cd /path/to/your/reddit/data
+``
+(replace the path with the location of wherever your data is)
+you can use tab-completion for path names
+after that, copy-paste the following command:
+```
+source <(https://raw.githubusercontent.com/paperbenni/imasubreddit/master/utilities/unite.sh)
+```
+Depending on your available computing resources and your filesize this is going to take a while. 
+When it's done you should see a temp folder and a bunch of files next to it. 
