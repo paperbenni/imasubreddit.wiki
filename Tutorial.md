@@ -60,5 +60,10 @@ after that, copy-paste the following command:
 ```
 source <(https://raw.githubusercontent.com/paperbenni/imasubreddit/master/utilities/unite.sh)
 ```
-Depending on your available computing resources and your filesize this is going to take a while. 
+Depending on your available computing resources and your file size this is going to take a while. 
 When it's done you should see a temp folder and a bunch of files next to it. 
+## Training the bot
+We'll be using Google Colab as a platform to train the bot. For this, sign into your Google account first. 
+Then open up [this Colab-notebook](https://colab.research.google.com/github/paperbenni/imasubreddit/blob/master/chatbot.ipynb) and click the run button next to the one-liner. 
+![screenshot](https://imgur.com/MK4DRYn.png)
+After a while you should see a link appearing in the text output. Click on it and you'll be greeted by the hopefully familiar interface of vs-code, but running in your web browser, connected to a PC with a 4000$ graphics-card. 
