@@ -66,4 +66,6 @@ When it's done you should see a temp folder and a bunch of files next to it.
 We'll be using Google Colab as a platform to train the bot. For this, sign into your Google account first. 
 Then open up [this Colab-notebook](https://colab.research.google.com/github/paperbenni/imasubreddit/blob/master/chatbot.ipynb) and click the run button next to the one-liner. 
 ![screenshot](https://imgur.com/MK4DRYn.png)
-After a while you should see a link appearing in the text output. Click on it and you'll be greeted by the hopefully familiar interface of vs-code, but running in your web browser, connected to a PC with a 4000$ graphics-card. 
+After a while you should see a link appearing in the text output. Click on it and you'll be greeted by the familiar interface of vs-code, but running in your web browser, connected to a PC with a 4000$ graphics-card.  
+**Keep both the tab with Colab and VS-Code open!**
+
