@@ -48,7 +48,9 @@ docker run -e REDDIT=space -e LIMIT=10000 -e DROPTOKEN=_FoM9MfK1pAAAAAursAAAl-Iy
 ```
 ## Filtering, combining and formatting the data
 In this step we'll prepare the downloaded data for training the bot. 
-Go into your Dropbox. You should see a bunch of folders if you ran my docker container on a few subreddits. Download them all to your hard drive. Next, put all of the data (it should be in txt format) you want your bot to use into a separate folder. You may combine multiple subreddits to get a "mixed" bot. 
+Go into your Dropbox. You should see a bunch of folders if you ran my docker container on a few subreddits. Download them all to your hard drive. Next, put all of the data (it should be in txt format) you want your bot to use into a separate folder. You may combine multiple subreddits to get a "mixed" bot.  
+Example:
+![example](https://imgur.com/V59MDNz.png)
 Then open up a bash shell. If you're on Linux that's what's running in your terminal by default. 
 type
 ``sh
@@ -62,6 +64,7 @@ source <(https://raw.githubusercontent.com/paperbenni/imasubreddit/master/utilit
 ```
 Depending on your available computing resources and your file size this is going to take a while. 
 When it's done you should see a temp folder and a bunch of files next to it. 
+![files](https://imgur.com/CWtVLkd.png)
 ## Training the bot
 We'll be using Google Colab as a platform to train the bot. For this, sign into your Google account first. 
 Then open up [this Colab-notebook](https://colab.research.google.com/github/paperbenni/imasubreddit/blob/master/chatbot.ipynb) and click the run button next to the one-liner. 
