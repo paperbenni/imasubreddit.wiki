@@ -69,6 +69,18 @@ When it's done you should see a temp folder and a bunch of files next to it.
 We'll be using Google Colab as a platform to train the bot. For this, sign into your Google account first. 
 Then open up [this Colab-notebook](https://colab.research.google.com/github/paperbenni/imasubreddit/blob/master/chatbot.ipynb) and click the run button next to the one-liner. 
 ![screenshot](https://imgur.com/MK4DRYn.png)
-After a while you should see a link appearing in the text output. Click on it and you'll be greeted by the familiar interface of vs-code, but running in your web browser, connected to a PC with a 4000$ graphics-card.  
+A below the text should appear. Click it and it will prompt you for files to upload. Navigate to the folder with your reddit-data and select **all files** except train.txt and the temp-folder. 
+They are now uploading and training should begin automatically. 
+## Talking to the bot
+After a while you should see an ngrok link appearing in the text output. Click on it and you'll be greeted by the familiar interface of vs-code, but running in your web browser, connected to a PC with a 4000$ graphics-card.  
 **Keep both the tab with Colab and VS-Code open!**
-
+You will have to wait a while before the bot is trained enough to be able to be talked to.
+For talking to the bot, switch to the VS-Code tab in your browser and click terminal --> create new terminal.
+You can resize the terminal in the bottom
+Type imatalk and press enter to start the chatbot. 
+You can now Type and phrase and see the chatbot's responses to it. Green means it's pretty sure a member of a subreddit would answer that, red means it knows it's not doing good. 
+Pres Ctrl-C to exit out and type imatalk again to see talk to it again, but including the training-progress done till then. 
+## Saving the bot
+If you are happy with the state of your chatbot and would like to have a permanent copy of it, exit out of the talking-script and type imasave. Then switch back to the colab-tab and open the side bar. Click on "files" and you should see chatbot.zip. Right click on it and choose download. It will **not** use your default download-manager, instead you can see the progress on the circle next to the file-name. The size of a neural net may well be over a gigabyte, so you have to be patient. 
+## Talking to a saved bot
+To talk to a previously downloaded bot, unzip the bot and open [this](https://colab.research.google.com/github/paperbenni/colab/blob/master/code.ipynb) notebook. Click run and you should again button prompting you for files. This time choose the folder with the bot. After uploading the files you should again see a link appearing. Click it, open a terminal like before and type imatalk to talk to the bot.  
