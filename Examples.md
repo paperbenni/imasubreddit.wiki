@@ -1,0 +1,3 @@
+Here is a list of examples. They have been trained on different subreddits for different amounts of time and are about as dumb as you'd expect from an AI made by a student. Although they are certainly not usable partners for a conversation, they still show interesting behaviors. r/the_Donald understands you better if you write in all-caps for example. 
+
+[the_Donald](http://showterm.io/c2cf617b95a3d6fe8e83a#164)
