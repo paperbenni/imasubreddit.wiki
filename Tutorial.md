@@ -60,7 +60,7 @@ cd /path/to/your/reddit/data
 you can use tab-completion for path names
 after that, copy-paste the following command:
 ```
-source <(https://raw.githubusercontent.com/paperbenni/imasubreddit/master/utilities/unite.sh)
+source <(curl https://raw.githubusercontent.com/paperbenni/imasubreddit/master/utilities/unite.sh)
 ```
 Depending on your available computing resources and your file size this is going to take a while. 
 When it's done you should see a temp folder and a bunch of files next to it. 
